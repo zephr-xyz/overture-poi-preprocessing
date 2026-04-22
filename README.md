@@ -57,20 +57,6 @@ Each tile contains a `waypoints` array. Each waypoint has:
 | `bt` | Building tenant names |
 | `asm` | Address-street mismatch flag |
 
-## Pipeline
-
-Entrances are computed by the [facade-poi-preprocessing](https://github.com/zephr-xyz/facade-poi-preprocessing) pipeline:
-
-1. **OSM name matching** (7-tier fuzzy match to OpenStreetMap POI nodes)
-2. **Building edge labeling** (match edges to nearest parallel road)
-3. **Shared wall detection** between adjacent buildings
-4. **Occlusion filtering** (edges facing into neighboring buildings)
-5. **Perpendicular facade snap** with interior wall penalty
-6. **Interior building reassignment** (enclosed buildings to street-facing neighbors)
-7. **Co-tenant entrance grouping** (same address = same entrance)
-8. **Indoor corridor snap** (mall POIs to OSM highway=corridor ways)
-9. **Nav context enrichment** (facade bearing, venue type, co-tenants)
-
 ## Download
 
 ### From GitHub Releases
@@ -94,4 +80,4 @@ Browse the data interactively: [Knowledge Graph Explorer](https://zephr-xyz.gith
 
 ## License
 
-The POI and building data is derived from Overture Maps (ODbL) and OpenStreetMap (ODbL). See [Overture Maps License](https://docs.overturemaps.org/attribution/) and [OSM License](https://www.openstreetmap.org/copyright).
+The POI and building data is derived from Overture Maps (CDLA) and OpenStreetMap (ODbL). See [Overture Maps License](https://docs.overturemaps.org/attribution/) and [OSM License](https://www.openstreetmap.org/copyright).
